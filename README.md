@@ -1,10 +1,2 @@
-/home/nnaemeka/hng-stage1/test-docker-app
-/home/nnaemeka/hng-stage1/deploy.sh
-/home/nnaemeka/hng-stage1/deploy_20251020_215820.log
-/home/nnaemeka/hng-stage1/deploy_20251020_215913.log
-/home/nnaemeka/hng-stage1/deploy_20251020_220207.log
-/home/nnaemeka/hng-stage1/deploy_20251020_220515.log
-/home/nnaemeka/hng-stage1/deploy_20251020_221304.log
-/home/nnaemeka/hng-stage1/deploy_20251020_221757.log
-/home/nnaemeka/hng-stage1/deploy_fixed.sh
-/home/nnaemeka/hng-stage1/README.md
+# test-docker-app
+Test app for HNG Stage 1 DevOps
